@@ -178,11 +178,11 @@ Immersive HCI claims become more defensible when design and evaluation are conne
 
 ## Data availability
 
-Licence-compatible supporting materials are available at https://github.com/KINGKAZMAX/immersive-hci-evidence-governance. Licensed Web of Science records are not redistributed. The repository documents the search specification, evidence-boundary decisions, calibration material and figure source data needed to understand and reproduce the framework-development workflow.
+Licence-compatible supporting materials are available in the versioned public release at https://github.com/KINGKAZMAX/immersive-hci-evidence-governance/releases/tag/v1.0. Licensed Web of Science records are not redistributed. The repository documents the search specification, evidence-boundary decisions, calibration material and figure source data needed to understand and reproduce the framework-development workflow.
 
 ## Code availability
 
-Code used for document checks and for rendering the conceptual figure from author-defined coordinates is available at https://github.com/KINGKAZMAX/immersive-hci-evidence-governance. The repository records software requirements and excludes licensed bibliographic exports.
+Code used for document checks and for rendering the conceptual figure from author-defined coordinates is available at https://github.com/KINGKAZMAX/immersive-hci-evidence-governance/releases/tag/v1.0. The repository records software requirements and excludes licensed bibliographic exports.
 
 ## Author contributions
 
