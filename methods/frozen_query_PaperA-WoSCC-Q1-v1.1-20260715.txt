@@ -1,0 +1,16 @@
+PaperA-WoSCC-Q1-v1.1-20260715
+Run date: 2026-07-15
+Indexes: SCI-EXPANDED, SSCI, A&HCI, ESCI, CPCI-S, CPCI-SSH
+Identified records: 12,736 in 26 Full Record and Cited References batches
+
+TS=(("human-computer interaction" OR "human computer interaction" OR HCI
+OR "interaction design" OR "interaction technique*" OR "input technique*"
+OR "user experience*" OR usab*)
+AND
+("immersive technolog*" OR "immersive environment*" OR "immersive system*"
+OR "immersive interact*" OR "immersive experience*" OR "virtual realit*"
+OR "augmented realit*" OR "mixed realit*" OR "extended realit*" OR XR
+OR "spatial computing" OR "360 degree video*" OR "360 video*" OR CAVE))
+AND DOP=2020-01-01/2026-07-15
+AND LA=(English)
+AND DT=(Article OR Review OR "Proceedings Paper")
